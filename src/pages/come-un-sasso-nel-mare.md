@@ -8,19 +8,37 @@ image: "/assets/images/hero/docu-copertina-senza-titolo.jpg"
 
 ## Underwater Genova: un viaggio nella storia.
 
-<img src="/assets/images/uploads/copertina-docu.jpg" alt="copertina del documentario &laquo;Come un sasso nel mare&raquo;" eleventy:widths="1920" loading="eager" decoding="sync">
+<img src="/assets/images/uploads/nuova-copertina-come-un-sasso-nel-mare.jpg" alt="copertina del documentario &laquo;Come un sasso nel mare&raquo;: illustrazione ad acquerello di un apneista che nuota tra gli scogli nel blu" eleventy:widths="1536" loading="eager" decoding="sync">
+
+👉 Guarda il trailer:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/q3mlBIKWEv0" title="Trailer del documentario «Come un sasso nel mare»" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Organizza una proiezione
 
 Vuoi aiutarci a tenere viva la memoria di chi ci ha insegnato ad amare e rispettare il mare? 💙
-Abbiamo aperto la campagna di crowdfunding per il documentario Come un sasso nel mare. 
+Porta «Come un sasso nel mare» nella tua città: organizziamo proiezioni presso circoli, auditorium, cinema, teatri, associazioni e altre realtà interessate.
 
-👉 Guarda il trailer: 
+👉 **[Contattaci](/contatti/)** per organizzare una proiezione.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Znn8h6J4NOs?si=bqhdZoVS2MvbawfU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### Le tappe del documentario
 
-Anche un piccolo contributo può fare la differenza:
-👉 https://sostieni.link/38796
+1. Auditorium Acquario di Genova
+2. Portoferraio - Isola d’Elba - Circolo Teseo Tesei
+3. Riva del Garda - Campionato Italiano Apnea Outdoor - FIPSAS
+4. Corriere dello Sport - Roma
+5. Varazze
+6. Camogli - Comune di Camogli
+7. Mondovì - Comune di Mondovì - Mondovì Sub
+8. Trevignano Romano / Lago di Bracciano - Vintage Scuba Days
+9. Ventotene - Campionato Italiano Safari Foto Sub - FIPSAS
+10. Capoliveri - Isola d’Elba - Esami M1 e M2 - FIPSAS
+11. Ivrea - Auditorium Mozart - Circolo Subacquei Canavesani
+12. Museo del Mare Genova - Festival della Scienza
 
-Grazie di cuore per il tuo sostegno! 🙏✨
+### Rassegna stampa
+
+👉 [Leggi la rassegna stampa del documentario](https://drive.google.com/drive/folders/1xrwpNwX-ZGe5mPh6P8Xg_SBtaCeHRA_k?usp=sharing)
 
 ### Intro
 
@@ -51,14 +69,3 @@ Subacqueo e istruttore di fotografia e video subacquei (CMAS), Claudio coltiva d
 È socio del Centro Subacqueo Mediterraneo "Duilio Marcante", il primo centro subacqueo d’Italia, nato a Genova nel 1954, custode di un patrimonio storico e culturale unico.
 
 Con il documentario "**Come un sasso nel mare**", Claudio racconta la nascita e l’evoluzione della subacquea a Genova, sottolineando il legame indissolubile tra la città e il suo mare. Un tributo alla sua terra e ai pionieri che, nel silenzio delle profondità, hanno scritto pagine fondamentali della storia subacquea mondiale.
-
-### Presentazione progetto
-<!-- 
-<div class="region"><custom-iframe @slug="1d6GvzMSoBn8eWdaaV35vicAga4--FQuW" @label="Watch this Google Drive video"></custom-iframe></div>
--->
-
-Visualizza la presentazione online di seguito, oppure <a href="https://www.csmduiliomarcante.it/assets/pdf/docufilm-come-un-sasso-nel-mare.pdf">scarica il .pdf</a>: 
-
-<iframe src="http://docs.google.com/gview?a=v&pid=explorer&chrome=false&api=true&embedded=true&srcid=1SJiBUpXpoWPW8iPZo9kgzfFAi4fThOPz&hl=it&embedded=true" style="width:100%; height:600px;" frameborder="0"></iframe>
-
-
